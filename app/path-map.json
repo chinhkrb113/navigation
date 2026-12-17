@@ -1,0 +1,782 @@
+[
+  {
+    "name": "assets/osm-carto/poi@3x.json",
+    "alias": "assets/osm-carto/alias_e145468b"
+  },
+  {
+    "name": "assets/osm-carto/poi@3x.png",
+    "alias": "assets/osm-carto/alias_621b1826"
+  },
+  {
+    "name": "res/color-v23/abc_btn_colored_borderless_text_material.xml",
+    "alias": "res/color/abc_btn_colored_borderless_text_material.xml"
+  },
+  {
+    "name": "res/color-v23/abc_btn_colored_text_material.xml",
+    "alias": "res/color/abc_btn_colored_text_material.xml"
+  },
+  {
+    "name": "res/color-v23/abc_color_highlight_material.xml",
+    "alias": "res/color/abc_color_highlight_material.xml"
+  },
+  {
+    "name": "res/color-v23/abc_tint_btn_checkable.xml",
+    "alias": "res/color/abc_tint_btn_checkable.xml"
+  },
+  {
+    "name": "res/color-v23/abc_tint_default.xml",
+    "alias": "res/color/abc_tint_default.xml"
+  },
+  {
+    "name": "res/color-v23/abc_tint_edittext.xml",
+    "alias": "res/color/abc_tint_edittext.xml"
+  },
+  {
+    "name": "res/color-v23/abc_tint_seek_thumb.xml",
+    "alias": "res/color/abc_tint_seek_thumb.xml"
+  },
+  {
+    "name": "res/color-v23/abc_tint_spinner.xml",
+    "alias": "res/color/abc_tint_spinner.xml"
+  },
+  {
+    "name": "res/color-v23/abc_tint_switch_track.xml",
+    "alias": "res/color/abc_tint_switch_track.xml"
+  },
+  {
+    "name": "res/drawable-anydpi-v24/maplibre_logo_icon.xml",
+    "alias": "res/drawable-anydpi/maplibre_logo_icon.xml"
+  },
+  {
+    "name": "res/drawable-hdpi-v4/common_full_open_on_phone.png",
+    "alias": "res/drawable-hdpi/common_full_open_on_phone.png"
+  },
+  {
+    "name": "res/drawable-ldrtl-mdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png",
+    "alias": "res/drawable-ldrtl-mdpi/abc_ic_menu_copy_mtrl_am_alpha.png"
+  },
+  {
+    "name": "res/drawable-ldrtl-mdpi-v17/abc_ic_menu_cut_mtrl_alpha.png",
+    "alias": "res/drawable-ldrtl-mdpi/abc_ic_menu_cut_mtrl_alpha.png"
+  },
+  {
+    "name": "res/drawable-ldrtl-mdpi-v17/abc_spinner_mtrl_am_alpha.9.png",
+    "alias": "res/drawable-ldrtl-mdpi/abc_spinner_mtrl_am_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png",
+    "alias": "res/drawable-mdpi/abc_ab_share_pack_mtrl_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+    "alias": "res/drawable-mdpi/abc_btn_check_to_on_mtrl_000.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+    "alias": "res/drawable-mdpi/abc_btn_check_to_on_mtrl_015.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+    "alias": "res/drawable-mdpi/abc_btn_radio_to_on_mtrl_000.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+    "alias": "res/drawable-mdpi/abc_btn_radio_to_on_mtrl_015.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+    "alias": "res/drawable-mdpi/abc_btn_switch_to_on_mtrl_00001.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+    "alias": "res/drawable-mdpi/abc_btn_switch_to_on_mtrl_00012.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_cab_background_top_mtrl_alpha.9.png",
+    "alias": "res/drawable-mdpi/abc_cab_background_top_mtrl_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png",
+    "alias": "res/drawable-mdpi/abc_ic_commit_search_api_mtrl_alpha.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+    "alias": "res/drawable-mdpi/abc_ic_menu_copy_mtrl_am_alpha.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+    "alias": "res/drawable-mdpi/abc_ic_menu_cut_mtrl_alpha.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+    "alias": "res/drawable-mdpi/abc_ic_menu_paste_mtrl_am_alpha.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+    "alias": "res/drawable-mdpi/abc_ic_menu_selectall_mtrl_alpha.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+    "alias": "res/drawable-mdpi/abc_ic_menu_share_mtrl_alpha.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ic_star_black_16dp.png",
+    "alias": "res/drawable-mdpi/abc_ic_star_black_16dp.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ic_star_black_36dp.png",
+    "alias": "res/drawable-mdpi/abc_ic_star_black_36dp.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ic_star_black_48dp.png",
+    "alias": "res/drawable-mdpi/abc_ic_star_black_48dp.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ic_star_half_black_16dp.png",
+    "alias": "res/drawable-mdpi/abc_ic_star_half_black_16dp.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ic_star_half_black_36dp.png",
+    "alias": "res/drawable-mdpi/abc_ic_star_half_black_36dp.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_ic_star_half_black_48dp.png",
+    "alias": "res/drawable-mdpi/abc_ic_star_half_black_48dp.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_list_divider_mtrl_alpha.9.png",
+    "alias": "res/drawable-mdpi/abc_list_divider_mtrl_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_list_focused_holo.9.png",
+    "alias": "res/drawable-mdpi/abc_list_focused_holo.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_list_longpressed_holo.9.png",
+    "alias": "res/drawable-mdpi/abc_list_longpressed_holo.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_list_pressed_holo_dark.9.png",
+    "alias": "res/drawable-mdpi/abc_list_pressed_holo_dark.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_list_pressed_holo_light.9.png",
+    "alias": "res/drawable-mdpi/abc_list_pressed_holo_light.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_list_selector_disabled_holo_dark.9.png",
+    "alias": "res/drawable-mdpi/abc_list_selector_disabled_holo_dark.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_list_selector_disabled_holo_light.9.png",
+    "alias": "res/drawable-mdpi/abc_list_selector_disabled_holo_light.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png",
+    "alias": "res/drawable-mdpi/abc_menu_hardkey_panel_mtrl_mult.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_popup_background_mtrl_mult.9.png",
+    "alias": "res/drawable-mdpi/abc_popup_background_mtrl_mult.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_scrubber_control_off_mtrl_alpha.png",
+    "alias": "res/drawable-mdpi/abc_scrubber_control_off_mtrl_alpha.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+    "alias": "res/drawable-mdpi/abc_scrubber_control_to_pressed_mtrl_000.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+    "alias": "res/drawable-mdpi/abc_scrubber_control_to_pressed_mtrl_005.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png",
+    "alias": "res/drawable-mdpi/abc_scrubber_primary_mtrl_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_scrubber_track_mtrl_alpha.9.png",
+    "alias": "res/drawable-mdpi/abc_scrubber_track_mtrl_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+    "alias": "res/drawable-mdpi/abc_spinner_mtrl_am_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+    "alias": "res/drawable-mdpi/abc_switch_track_mtrl_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+    "alias": "res/drawable-mdpi/abc_tab_indicator_mtrl_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl_dark.png",
+    "alias": "res/drawable-mdpi/abc_text_select_handle_left_mtrl_dark.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl_light.png",
+    "alias": "res/drawable-mdpi/abc_text_select_handle_left_mtrl_light.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl_dark.png",
+    "alias": "res/drawable-mdpi/abc_text_select_handle_middle_mtrl_dark.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl_light.png",
+    "alias": "res/drawable-mdpi/abc_text_select_handle_middle_mtrl_light.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl_dark.png",
+    "alias": "res/drawable-mdpi/abc_text_select_handle_right_mtrl_dark.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl_light.png",
+    "alias": "res/drawable-mdpi/abc_text_select_handle_right_mtrl_light.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_textfield_activated_mtrl_alpha.9.png",
+    "alias": "res/drawable-mdpi/abc_textfield_activated_mtrl_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_textfield_default_mtrl_alpha.9.png",
+    "alias": "res/drawable-mdpi/abc_textfield_default_mtrl_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png",
+    "alias": "res/drawable-mdpi/abc_textfield_search_activated_mtrl_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png",
+    "alias": "res/drawable-mdpi/abc_textfield_search_default_mtrl_alpha.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/maplibre_compass_icon.png",
+    "alias": "res/drawable-mdpi/maplibre_compass_icon.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/maplibre_logo_helmet.png",
+    "alias": "res/drawable-mdpi/maplibre_logo_helmet.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/notification_bg_low_normal.9.png",
+    "alias": "res/drawable-mdpi/notification_bg_low_normal.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/notification_bg_low_pressed.9.png",
+    "alias": "res/drawable-mdpi/notification_bg_low_pressed.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/notification_bg_normal.9.png",
+    "alias": "res/drawable-mdpi/notification_bg_normal.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/notification_bg_normal_pressed.9.png",
+    "alias": "res/drawable-mdpi/notification_bg_normal_pressed.9.png"
+  },
+  {
+    "name": "res/drawable-mdpi-v4/notify_panel_notification_icon_bg.png",
+    "alias": "res/drawable-mdpi/notify_panel_notification_icon_bg.png"
+  },
+  {
+    "name": "res/drawable-night-nodpi-v8/startup_loading.webp",
+    "alias": "res/drawable-night-nodpi/startup_loading.webp"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_exit.png",
+    "alias": "res/drawable-nodpi/community_sign_exit.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_left_only.png",
+    "alias": "res/drawable-nodpi/community_sign_left_only.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_no_cars.png",
+    "alias": "res/drawable-nodpi/community_sign_no_cars.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_no_left_or_u_turn.png",
+    "alias": "res/drawable-nodpi/community_sign_no_left_or_u_turn.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_no_left_turn.png",
+    "alias": "res/drawable-nodpi/community_sign_no_left_turn.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_no_motorcycles.png",
+    "alias": "res/drawable-nodpi/community_sign_no_motorcycles.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_no_overtaking.png",
+    "alias": "res/drawable-nodpi/community_sign_no_overtaking.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_no_parking.png",
+    "alias": "res/drawable-nodpi/community_sign_no_parking.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_no_right_or_u_turn.png",
+    "alias": "res/drawable-nodpi/community_sign_no_right_or_u_turn.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_no_right_turn.png",
+    "alias": "res/drawable-nodpi/community_sign_no_right_turn.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_no_stopping.png",
+    "alias": "res/drawable-nodpi/community_sign_no_stopping.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_no_straight.png",
+    "alias": "res/drawable-nodpi/community_sign_no_straight.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_no_u_turn.png",
+    "alias": "res/drawable-nodpi/community_sign_no_u_turn.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_residential_end.png",
+    "alias": "res/drawable-nodpi/community_sign_residential_end.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_residential_start.png",
+    "alias": "res/drawable-nodpi/community_sign_residential_start.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_right_only.png",
+    "alias": "res/drawable-nodpi/community_sign_right_only.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_sign_straight_only.png",
+    "alias": "res/drawable-nodpi/community_sign_straight_only.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_10.png",
+    "alias": "res/drawable-nodpi/community_speed_10.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_100.png",
+    "alias": "res/drawable-nodpi/community_speed_100.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_110.png",
+    "alias": "res/drawable-nodpi/community_speed_110.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_120.png",
+    "alias": "res/drawable-nodpi/community_speed_120.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_15.png",
+    "alias": "res/drawable-nodpi/community_speed_15.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_20.png",
+    "alias": "res/drawable-nodpi/community_speed_20.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_25.png",
+    "alias": "res/drawable-nodpi/community_speed_25.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_30.png",
+    "alias": "res/drawable-nodpi/community_speed_30.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_35.png",
+    "alias": "res/drawable-nodpi/community_speed_35.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_40.png",
+    "alias": "res/drawable-nodpi/community_speed_40.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_45.png",
+    "alias": "res/drawable-nodpi/community_speed_45.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_5.png",
+    "alias": "res/drawable-nodpi/community_speed_5.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_50.png",
+    "alias": "res/drawable-nodpi/community_speed_50.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_60.png",
+    "alias": "res/drawable-nodpi/community_speed_60.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_70.png",
+    "alias": "res/drawable-nodpi/community_speed_70.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_80.png",
+    "alias": "res/drawable-nodpi/community_speed_80.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/community_speed_90.png",
+    "alias": "res/drawable-nodpi/community_speed_90.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/g_navigation_app_icon_artwork.png",
+    "alias": "res/drawable-nodpi/g_navigation_app_icon_artwork.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnav_watch_mark_arrow.png",
+    "alias": "res/drawable-nodpi/gnav_watch_mark_arrow.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnav_watch_mark_bicycle.png",
+    "alias": "res/drawable-nodpi/gnav_watch_mark_bicycle.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnav_watch_mark_car.png",
+    "alias": "res/drawable-nodpi/gnav_watch_mark_car.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnav_watch_mark_dot.png",
+    "alias": "res/drawable-nodpi/gnav_watch_mark_dot.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnav_watch_mark_motorcycle.png",
+    "alias": "res/drawable-nodpi/gnav_watch_mark_motorcycle.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnav_watch_mark_pickup.png",
+    "alias": "res/drawable-nodpi/gnav_watch_mark_pickup.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnav_watch_mark_scooter.png",
+    "alias": "res/drawable-nodpi/gnav_watch_mark_scooter.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_hud_camera_speed.png",
+    "alias": "res/drawable-nodpi/gnavi_hud_camera_speed.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_hud_car.png",
+    "alias": "res/drawable-nodpi/gnavi_hud_car.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_hud_scooter.png",
+    "alias": "res/drawable-nodpi/gnavi_hud_scooter.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_hud_sedan.png",
+    "alias": "res/drawable-nodpi/gnavi_hud_sedan.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_en_1.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_en_1.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_en_2.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_en_2.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_en_3.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_en_3.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_en_4.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_en_4.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_vi_1.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_vi_1.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_vi_2.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_vi_2.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_vi_3.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_vi_3.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_vi_4.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_vi_4.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_zh_hans_1.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_zh_hans_1.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_zh_hans_2.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_zh_hans_2.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_zh_hans_3.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_zh_hans_3.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_zh_hans_4.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_zh_hans_4.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_zh_hant_1.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_zh_hant_1.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_zh_hant_2.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_zh_hant_2.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_zh_hant_3.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_zh_hant_3.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_install_guide_zh_hant_4.png",
+    "alias": "res/drawable-nodpi/gnavi_install_guide_zh_hant_4.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_round_10.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_round_10.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_round_11.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_round_11.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_round_14.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_round_14.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_round_15.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_round_15.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_round_2.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_round_2.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_round_3.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_round_3.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_round_6.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_round_6.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_round_7.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_round_7.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_square_10.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_square_10.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_square_11.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_square_11.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_square_14.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_square_14.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_square_15.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_square_15.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_square_2.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_square_2.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_square_3.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_square_3.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_square_6.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_square_6.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_warn_square_7.jpg",
+    "alias": "res/drawable-nodpi/gnavi_warn_square_7.jpg"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_watch_stop.png",
+    "alias": "res/drawable-nodpi/gnavi_watch_stop.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_watch_turn_left.png",
+    "alias": "res/drawable-nodpi/gnavi_watch_turn_left.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavi_watch_turn_right.png",
+    "alias": "res/drawable-nodpi/gnavi_watch_turn_right.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/gnavigation_watch_app_icon.png",
+    "alias": "res/drawable-nodpi/gnavigation_watch_app_icon.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/haze_noise.webp",
+    "alias": "res/drawable-nodpi/haze_noise.webp"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/home_ios_frame_fit.png",
+    "alias": "res/drawable-nodpi/home_ios_frame_fit.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/home_ios_frame_round.png",
+    "alias": "res/drawable-nodpi/home_ios_frame_round.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/startup_loading.webp",
+    "alias": "res/drawable-nodpi/startup_loading.webp"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/watch5_finish_flag.png",
+    "alias": "res/drawable-nodpi/watch5_finish_flag.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/watch5_hud_car.png",
+    "alias": "res/drawable-nodpi/watch5_hud_car.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/watch5_hud_sheet.png",
+    "alias": "res/drawable-nodpi/watch5_hud_sheet.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/watch_preview_navigation_arrow.png",
+    "alias": "res/drawable-nodpi/watch_preview_navigation_arrow.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/watch_preview_turn_right.png",
+    "alias": "res/drawable-nodpi/watch_preview_turn_right.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/welcome_watch_map.webp",
+    "alias": "res/drawable-nodpi/welcome_watch_map.webp"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/widget_preview_bar.png",
+    "alias": "res/drawable-nodpi/widget_preview_bar.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/widget_preview_panel.png",
+    "alias": "res/drawable-nodpi/widget_preview_panel.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/widget_preview_small.png",
+    "alias": "res/drawable-nodpi/widget_preview_small.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/xiaomi_watch_mark_arrow.png",
+    "alias": "res/drawable-nodpi/xiaomi_watch_mark_arrow.png"
+  },
+  {
+    "name": "res/drawable-nodpi-v4/zepp_watch_app_icon.png",
+    "alias": "res/drawable-nodpi/zepp_watch_app_icon.png"
+  },
+  {
+    "name": "res/drawable-v21/abc_action_bar_item_background_material.xml",
+    "alias": "res/drawable/abc_action_bar_item_background_material.xml"
+  },
+  {
+    "name": "res/drawable-v21/abc_btn_colored_material.xml",
+    "alias": "res/drawable/abc_btn_colored_material.xml"
+  },
+  {
+    "name": "res/drawable-v21/abc_dialog_material_background.xml",
+    "alias": "res/drawable/abc_dialog_material_background.xml"
+  },
+  {
+    "name": "res/drawable-v21/abc_edit_text_material.xml",
+    "alias": "res/drawable/abc_edit_text_material.xml"
+  },
+  {
+    "name": "res/drawable-v21/abc_list_divider_material.xml",
+    "alias": "res/drawable/abc_list_divider_material.xml"
+  },
+  {
+    "name": "res/drawable-v21/notification_action_background.xml",
+    "alias": "res/drawable/notification_action_background.xml"
+  },
+  {
+    "name": "res/drawable-v23/abc_control_background_material.xml",
+    "alias": "res/drawable/abc_control_background_material.xml"
+  },
+  {
+    "name": "res/drawable-watch-v20/abc_dialog_material_background.xml",
+    "alias": "res/drawable-watch/abc_dialog_material_background.xml"
+  },
+  {
+    "name": "res/layout-v21/notification_action.xml",
+    "alias": "res/layout/notification_action.xml"
+  },
+  {
+    "name": "res/layout-v21/notification_action_tombstone.xml",
+    "alias": "res/layout/notification_action_tombstone.xml"
+  },
+  {
+    "name": "res/layout-v21/notification_template_custom_big.xml",
+    "alias": "res/layout/notification_template_custom_big.xml"
+  },
+  {
+    "name": "res/layout-v21/notification_template_icon_group.xml",
+    "alias": "res/layout/notification_template_icon_group.xml"
+  },
+  {
+    "name": "res/layout-v26/abc_screen_toolbar.xml",
+    "alias": "res/layout/abc_screen_toolbar.xml"
+  },
+  {
+    "name": "res/layout-watch-v20/abc_alert_dialog_button_bar_material.xml",
+    "alias": "res/layout-watch/abc_alert_dialog_button_bar_material.xml"
+  },
+  {
+    "name": "res/layout-watch-v20/abc_alert_dialog_title_material.xml",
+    "alias": "res/layout-watch/abc_alert_dialog_title_material.xml"
+  },
+  {
+    "name": "res/mipmap-anydpi-v26/ic_launcher.xml",
+    "alias": "res/mipmap-anydpi/ic_launcher.xml"
+  },
+  {
+    "name": "res/mipmap-anydpi-v26/ic_launcher_round.xml",
+    "alias": "res/mipmap-anydpi/ic_launcher_round.xml"
+  },
+  {
+    "name": "res/mipmap-hdpi-v4/ic_launcher.png",
+    "alias": "res/mipmap-hdpi/ic_launcher.png"
+  },
+  {
+    "name": "res/mipmap-hdpi-v4/ic_launcher_round.png",
+    "alias": "res/mipmap-hdpi/ic_launcher_round.png"
+  },
+  {
+    "name": "res/mipmap-mdpi-v4/ic_launcher.png",
+    "alias": "res/mipmap-mdpi/ic_launcher.png"
+  },
+  {
+    "name": "res/mipmap-mdpi-v4/ic_launcher_round.png",
+    "alias": "res/mipmap-mdpi/ic_launcher_round.png"
+  },
+  {
+    "name": "res/mipmap-xhdpi-v4/ic_launcher.png",
+    "alias": "res/mipmap-xhdpi/ic_launcher.png"
+  },
+  {
+    "name": "res/mipmap-xhdpi-v4/ic_launcher_round.png",
+    "alias": "res/mipmap-xhdpi/ic_launcher_round.png"
+  },
+  {
+    "name": "res/mipmap-xxhdpi-v4/ic_launcher.png",
+    "alias": "res/mipmap-xxhdpi/ic_launcher.png"
+  },
+  {
+    "name": "res/mipmap-xxhdpi-v4/ic_launcher_round.png",
+    "alias": "res/mipmap-xxhdpi/ic_launcher_round.png"
+  },
+  {
+    "name": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+    "alias": "res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "name": "res/mipmap-xxxhdpi-v4/ic_launcher_round.png",
+    "alias": "res/mipmap-xxxhdpi/ic_launcher_round.png"
+  }
+]

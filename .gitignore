@@ -1,0 +1,44 @@
+# --- Signing secrets: NEVER commit ---
+keystore/
+*.jks
+*.keystore
+
+# --- Original input binaries (owner's own build; large) ---
+artifacts/
+
+# --- Downloadable tooling ---
+tools/*.jar
+
+# --- Build outputs ---
+dist/
+*.apk
+*.idsig
+*.apks
+*.xapk
+
+# --- APKEditor rebuild cache (regenerated) ---
+app/.cache/
+
+# --- OS cruft ---
+Thumbs.db
+.DS_Store
+
+# --- Bundled 58 MB ASR model (kept on disk for build, not tracked) ---
+app/root/assets/asr/vi-gipformer*
+
+# --- Secrets: env, keys, certs — NEVER commit ---
+.env
+.env.*
+*.env
+*.pem
+*.p12
+*.pfx
+*.key
+id_rsa
+id_rsa.*
+*.der
+secrets*.json
+google-services.json
+GoogleService-Info.plist
+*.secret
+local.properties

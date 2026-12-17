@@ -1,0 +1,293 @@
+{
+  "dataset": "Vietnamese Provinces Database",
+  "upstreamRepository": "https://github.com/thanglequoc/vietnamese-provinces-database",
+  "commit": "8b78ba5118715e1fa81769286724db79346abf52",
+  "sourceMap": "https://sapnhap.bando.com.vn/",
+  "license": "MIT; full upstream notice in vietnam-provinces-LICENSE.txt",
+  "existingProvenance": "vietnam-provinces-provenance.json",
+  "generator": "tools/offline-maps/generate-province-locator.py",
+  "method": "All original polygon components and rings, including holes, in original order. Flat longitude/latitude pairs at binary64 precision, lossless gzip; no geometric simplification, coordinate rounding or island removal. Province IDs map to the existing 34-province catalog.",
+  "asset": "vietnam-province-locator-v1.bin",
+  "assetBytes": 649735,
+  "uncompressedBytes": 1922289,
+  "assetSha256": "c625d8ee509109de50f91274ad52a28fda2904401a24193fd83d26481ee8574a",
+  "uncompressedSha256": "b642d025a0f534a6faf35a754f6604c4f784fb7a07fb00a7a989eefa9ea7e750",
+  "provinces": 34,
+  "components": 403,
+  "holes": 0,
+  "vertices": 92875,
+  "records": [
+    {
+      "id": "01",
+      "upstreamPath": "json/geojson/01_ha_noi/01_ha_noi.geojson",
+      "upstreamSha256": "0f057e5166bdf614ddcd6dc5d0f2f35b39097ad0fdea1554ceef217a6a0d61e8",
+      "components": 1,
+      "holes": 0,
+      "vertices": 1153
+    },
+    {
+      "id": "04",
+      "upstreamPath": "json/geojson/04_cao_bang/04_cao_bang.geojson",
+      "upstreamSha256": "21f3a71d69d059432136bea1b8d6b930ed06675367512ea3a547bd6fd9d51c73",
+      "components": 1,
+      "holes": 0,
+      "vertices": 1594
+    },
+    {
+      "id": "08",
+      "upstreamPath": "json/geojson/08_tuyen_quang/08_tuyen_quang.geojson",
+      "upstreamSha256": "7260f131540cfe1349d7f0cf4c558ca9f491db82ec62b66a1715066049c43d86",
+      "components": 1,
+      "holes": 0,
+      "vertices": 1542
+    },
+    {
+      "id": "11",
+      "upstreamPath": "json/geojson/11_dien_bien/11_dien_bien.geojson",
+      "upstreamSha256": "020abaa26642c00a5aa2277bf0490b898aaaea7532cb34b02595898d42c7f8ff",
+      "components": 1,
+      "holes": 0,
+      "vertices": 1288
+    },
+    {
+      "id": "12",
+      "upstreamPath": "json/geojson/12_lai_chau/12_lai_chau.geojson",
+      "upstreamSha256": "ce0dbc64485b5b4f971fb6f0d0f1ab6d0d40469f9b431997bf909aa50f349fee",
+      "components": 1,
+      "holes": 0,
+      "vertices": 1183
+    },
+    {
+      "id": "14",
+      "upstreamPath": "json/geojson/14_son_la/14_son_la.geojson",
+      "upstreamSha256": "7faeaa13242391decf621711c6399c88edb9ba8e6753445f4aea862c3d14d0fa",
+      "components": 1,
+      "holes": 0,
+      "vertices": 1376
+    },
+    {
+      "id": "15",
+      "upstreamPath": "json/geojson/15_lao_cai/15_lao_cai.geojson",
+      "upstreamSha256": "fdbe1fbd9cba83005fdb365f861c3009be2d06aa667ed738199c64e9039f879d",
+      "components": 1,
+      "holes": 0,
+      "vertices": 1427
+    },
+    {
+      "id": "19",
+      "upstreamPath": "json/geojson/19_thai_nguyen/19_thai_nguyen.geojson",
+      "upstreamSha256": "83a419ecf4a3d5593411293640a063c34805dcdc427b616433a2759b6e9a8cda",
+      "components": 1,
+      "holes": 0,
+      "vertices": 1411
+    },
+    {
+      "id": "20",
+      "upstreamPath": "json/geojson/20_lang_son/20_lang_son.geojson",
+      "upstreamSha256": "4344095b4e86febae803a79b33b10459ffcbf1defc5a8c7dba15afdd7dbffdfd",
+      "components": 1,
+      "holes": 0,
+      "vertices": 2071
+    },
+    {
+      "id": "22",
+      "upstreamPath": "json/geojson/22_quang_ninh/22_quang_ninh.geojson",
+      "upstreamSha256": "ce891474d34c03832478838f39043a4fcf61e9167c946bb2678cf89b85977435",
+      "components": 91,
+      "holes": 0,
+      "vertices": 8049
+    },
+    {
+      "id": "24",
+      "upstreamPath": "json/geojson/24_bac_ninh/24_bac_ninh.geojson",
+      "upstreamSha256": "d37f3590731ee4e2300dcac1bc3d19356a340188eeebab341db82944e0ce74ec",
+      "components": 1,
+      "holes": 0,
+      "vertices": 1294
+    },
+    {
+      "id": "25",
+      "upstreamPath": "json/geojson/25_phu_tho/25_phu_tho.geojson",
+      "upstreamSha256": "49d5fd19ecfbe02b486c8885e601982b51dc602b048eedf5a6b8dbe9f5e11f77",
+      "components": 1,
+      "holes": 0,
+      "vertices": 1781
+    },
+    {
+      "id": "31",
+      "upstreamPath": "json/geojson/31_hai_phong/31_hai_phong.geojson",
+      "upstreamSha256": "0e9dacddb6a1753e00698bf164b6e70d21950c6e960c3c544209e46e1763b1c3",
+      "components": 13,
+      "holes": 0,
+      "vertices": 1969
+    },
+    {
+      "id": "33",
+      "upstreamPath": "json/geojson/33_hung_yen/33_hung_yen.geojson",
+      "upstreamSha256": "246a7e175953ea385b005abb5bca933593feca2fef1219e7a53005733bbc1c10",
+      "components": 1,
+      "holes": 0,
+      "vertices": 823
+    },
+    {
+      "id": "37",
+      "upstreamPath": "json/geojson/37_ninh_binh/37_ninh_binh.geojson",
+      "upstreamSha256": "906b7f5f21d9a0c5aba25e709cadbd43155d56a2fdc9f1a05655326229db0604",
+      "components": 1,
+      "holes": 0,
+      "vertices": 818
+    },
+    {
+      "id": "38",
+      "upstreamPath": "json/geojson/38_thanh_hoa/38_thanh_hoa.geojson",
+      "upstreamSha256": "88eea91152a88f6dfb398b8647c537744ba3aa1d0799f89e23f1de2ac8c2ce70",
+      "components": 9,
+      "holes": 0,
+      "vertices": 1990
+    },
+    {
+      "id": "40",
+      "upstreamPath": "json/geojson/40_nghe_an/40_nghe_an.geojson",
+      "upstreamSha256": "0614867fe78fd63b44061f94ef22f0f4f270c6bcfbd995e4d7eb175b834dea50",
+      "components": 2,
+      "holes": 0,
+      "vertices": 3177
+    },
+    {
+      "id": "42",
+      "upstreamPath": "json/geojson/42_ha_tinh/42_ha_tinh.geojson",
+      "upstreamSha256": "9703fb67ee694732b3981044e7dfc28127270a9be30ef7be4fc9590897c86062",
+      "components": 3,
+      "holes": 0,
+      "vertices": 2078
+    },
+    {
+      "id": "44",
+      "upstreamPath": "json/geojson/44_quang_tri/44_quang_tri.geojson",
+      "upstreamSha256": "aa69875ce368a89c8ce33c9f2be8707242e7f8a4fd24010df53c67ea15138753",
+      "components": 2,
+      "holes": 0,
+      "vertices": 3628
+    },
+    {
+      "id": "46",
+      "upstreamPath": "json/geojson/46_hue/46_hue.geojson",
+      "upstreamSha256": "2b4d12cc9aa16ad72dfde0ec3794d882f9a87c8e1bf8a87eed257e85180bb687",
+      "components": 1,
+      "holes": 0,
+      "vertices": 2259
+    },
+    {
+      "id": "48",
+      "upstreamPath": "json/geojson/48_da_nang/48_da_nang.geojson",
+      "upstreamSha256": "6d085f01b9a419920df29c36eb11a5624d93d2f34ab7005e67e5588e820b25d1",
+      "components": 53,
+      "holes": 0,
+      "vertices": 4390
+    },
+    {
+      "id": "51",
+      "upstreamPath": "json/geojson/51_quang_ngai/51_quang_ngai.geojson",
+      "upstreamSha256": "c6361ce272d42359f3106accd4982b4db61858f14052cb9776609cc760e3a197",
+      "components": 3,
+      "holes": 0,
+      "vertices": 4831
+    },
+    {
+      "id": "52",
+      "upstreamPath": "json/geojson/52_gia_lai/52_gia_lai.geojson",
+      "upstreamSha256": "f3dcadbba934137131603098315b0922da9e6e42b3bb96a75fffec31be3ac618",
+      "components": 1,
+      "holes": 0,
+      "vertices": 4236
+    },
+    {
+      "id": "56",
+      "upstreamPath": "json/geojson/56_khanh_hoa/56_khanh_hoa.geojson",
+      "upstreamSha256": "3cbfab0ed82725c91a45edd24cfdea107f2a733d1f7074c331738db395cada4e",
+      "components": 164,
+      "holes": 0,
+      "vertices": 8814
+    },
+    {
+      "id": "66",
+      "upstreamPath": "json/geojson/66_dak_lak/66_dak_lak.geojson",
+      "upstreamSha256": "cfbb0058e03a5938fedb2e68bd2f9777d6c830e4636e65618528895d91b5a222",
+      "components": 3,
+      "holes": 0,
+      "vertices": 5252
+    },
+    {
+      "id": "68",
+      "upstreamPath": "json/geojson/68_lam_dong/68_lam_dong.geojson",
+      "upstreamSha256": "3069706af72299d49712d690e71c7f6941dd323aaf129b1904e1b8c491bf9830",
+      "components": 6,
+      "holes": 0,
+      "vertices": 3262
+    },
+    {
+      "id": "75",
+      "upstreamPath": "json/geojson/75_dong_nai/75_dong_nai.geojson",
+      "upstreamSha256": "58c7b21060f5e049868bfff9746008e1a3dd722c3d6dc0387b37af59d9e9405f",
+      "components": 1,
+      "holes": 0,
+      "vertices": 2903
+    },
+    {
+      "id": "79",
+      "upstreamPath": "json/geojson/79_ho_chi_minh/79_ho_chi_minh.geojson",
+      "upstreamSha256": "719909e60b16667796cc2afe3754db909b16cbe212dfecabe7c74f25dfcb6022",
+      "components": 7,
+      "holes": 0,
+      "vertices": 4219
+    },
+    {
+      "id": "80",
+      "upstreamPath": "json/geojson/80_tay_ninh/80_tay_ninh.geojson",
+      "upstreamSha256": "fa6353ed1190bb980e8b7aefda1f776b9f3c3a74629ffcbb488ae5ebfa5cbde4",
+      "components": 1,
+      "holes": 0,
+      "vertices": 2565
+    },
+    {
+      "id": "82",
+      "upstreamPath": "json/geojson/82_dong_thap/82_dong_thap.geojson",
+      "upstreamSha256": "0f526bb13d9e170aa7fe340291997372d23b7a8f4db53ea33ce1cb0ae72e16da",
+      "components": 1,
+      "holes": 0,
+      "vertices": 1613
+    },
+    {
+      "id": "86",
+      "upstreamPath": "json/geojson/86_vinh_long/86_vinh_long.geojson",
+      "upstreamSha256": "cf79c084d2183778359192da9263128fa160a31e590fb729bfb761b6aae766da",
+      "components": 2,
+      "holes": 0,
+      "vertices": 683
+    },
+    {
+      "id": "91",
+      "upstreamPath": "json/geojson/91_an_giang/91_an_giang.geojson",
+      "upstreamSha256": "f926c0b04468a4c7ed05ae0d8ccf17792b87e1b4a5dae60cb5c45b061a22d03d",
+      "components": 21,
+      "holes": 0,
+      "vertices": 4979
+    },
+    {
+      "id": "92",
+      "upstreamPath": "json/geojson/92_can_tho/92_can_tho.geojson",
+      "upstreamSha256": "dc059d789fbfacf866d5e1ab6423778f956f2249aed0b4bc7c5653b56751ebd9",
+      "components": 1,
+      "holes": 0,
+      "vertices": 1394
+    },
+    {
+      "id": "96",
+      "upstreamPath": "json/geojson/96_ca_mau/96_ca_mau.geojson",
+      "upstreamSha256": "577dbf7ed1be729369d1b1f7327fcc392ea0dc8dff8bf5186a6a424a8cfc410d",
+      "components": 5,
+      "holes": 0,
+      "vertices": 2823
+    }
+  ]
+}

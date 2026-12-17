@@ -1,0 +1,15 @@
+.class public final Lsl2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public a:I
+
+.field public b:J
+
+.field public c:I
+
+.field public d:[J
+
+.field public e:[J

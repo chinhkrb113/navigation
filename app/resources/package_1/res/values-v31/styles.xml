@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <style name="Theme.WristNavigation.Launch" parent="@style/Theme.WristNavigation">
+    <item name="android:windowBackground">@drawable/startup_window</item>
+    <item name="android:windowSplashScreenBackground">@color/startup_splash_fill</item>
+  </style>
+</resources>

@@ -1,0 +1,10 @@
+{
+  "freeTrialDays": 3,
+  "staleEventTimeoutSeconds": 30,
+  "disconnectTimeoutSeconds": 30,
+  "retryDelaysMillis": [300, 1000],
+  "supportedSourceIds": ["open_street_map"],
+  "lifetimeProductId": "nav_premium_lifetime",
+  "lifetimePriceVnd": 55000,
+  "trialRequiresAccount": true
+}

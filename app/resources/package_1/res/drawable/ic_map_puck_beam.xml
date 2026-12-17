@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<vector android:height="42.0dp"
+        android:width="42.0dp"
+        android:viewportWidth="42.0"
+        android:viewportHeight="42.0" xmlns:android="http://schemas.android.com/apk/res/android">
+  <path android:fillColor="@drawable/$ic_map_puck_beam__0"
+        android:pathData="M21,21L5,0Q21,-5 37,0L21,21Z" />
+  <path android:fillColor="#263f8cff"
+        android:pathData="M21,9a12,12 0,1 0,0.01,0Z" />
+</vector>

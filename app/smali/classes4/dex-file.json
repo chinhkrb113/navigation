@@ -1,0 +1,7 @@
+{
+  "version": 39,
+  "markers": [
+    "~~L8{\"backend\":\"cf\",\"compilation-mode\":\"release\",\"desugared-library-identifiers\":[\"com.tools.android:desugar_jdk_libs_configuration_nio:2.1.5\"],\"has-checksums\":false,\"min-api\":28,\"version\":\"9.4.14\"}",
+    "~~R8{\"backend\":\"dex\",\"compilation-mode\":\"release\",\"has-checksums\":false,\"min-api\":28,\"pg-map-id\":\"d81dc6c7d9c8e8db1f17928b6efbd5cd4502f1e52899c9fcf068bfbe08b6f5eb\",\"r8-mode\":\"full\",\"version\":\"9.4.14\"}"
+  ]
+}

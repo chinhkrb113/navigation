@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <color name="shortcut_background">#ff303134</color>
+  <color name="startup_splash_fill">#ff1c1c1e</color>
+  <color name="startup_window_fill">#ff07357b</color>
+  <color name="widget_accent">#ff8ab4f8</color>
+  <color name="widget_field">#ff303134</color>
+  <color name="widget_pressed">#33ffffff</color>
+  <color name="widget_surface">#ff202124</color>
+  <color name="widget_text">#ffe8eaed</color>
+  <color name="widget_text_secondary">#ff9aa0a6</color>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<vector android:height="48.0dp"
+        android:width="48.0dp"
+        android:viewportWidth="24.0"
+        android:viewportHeight="24.0" xmlns:android="http://schemas.android.com/apk/res/android">
+  <path android:fillColor="#ffffffff"
+        android:pathData="M0.4,12a11.6,11.6 0 1,0 23.2,0a11.6,11.6 0 1,0 -23.2,0Z" />
+  <path android:fillColor="#ffc62828"
+        android:pathData="M1.8,12a10.2,10.2 0 1,0 20.4,0a10.2,10.2 0 1,0 -20.4,0Z" />
+  <path android:fillColor="#ffffffff"
+        android:pathData="M7.42,11.3L13.78,11.3Q14.9,11.3 14.9,12.42L14.9,14.48Q14.9,15.6 13.78,15.6L7.42,15.6Q6.3,15.6 6.3,14.48L6.3,12.42Q6.3,11.3 7.42,11.3Z" />
+  <path android:fillColor="#ffffffff"
+        android:pathData="M7.5,11.3L8.36,8.55L12.84,8.55L13.7,11.3Z" />
+  <path android:fillColor="#ffffffff"
+        android:pathData="M7.25,15.26L8.11,15.26Q8.54,15.26 8.54,15.69L8.54,16.55Q8.54,16.98 8.11,16.98L7.25,16.98Q6.82,16.98 6.82,16.55L6.82,15.69Q6.82,15.26 7.25,15.26Z" />
+  <path android:fillColor="#ffffffff"
+        android:pathData="M13.09,15.26L13.95,15.26Q14.38,15.26 14.38,15.69L14.38,16.55Q14.38,16.98 13.95,16.98L13.09,16.98Q12.66,16.98 12.66,16.55L12.66,15.69Q12.66,15.26 13.09,15.26Z" />
+  <path android:fillColor="#ffc62828"
+        android:pathData="M8.28,10.96L8.92,9.24L12.28,9.24L12.92,10.96Z" />
+  <path android:fillColor="#ffc62828"
+        android:pathData="M7.12,13.36a0.82,0.82 0 1,0 1.63,0a0.82,0.82 0 1,0 -1.63,0Z" />
+  <path android:fillColor="#ffc62828"
+        android:pathData="M12.45,13.36a0.82,0.82 0 1,0 1.63,0a0.82,0.82 0 1,0 -1.63,0Z" />
+  <path android:fillColor="#ffffffff"
+        android:pathData="M16.4,4.8L16.99,6.77L18.8,5.8L17.83,7.61L19.8,8.2L17.83,8.79L18.8,10.6L16.99,9.63L16.4,11.6L15.81,9.63L14,10.6L14.97,8.79L13,8.2L14.97,7.61L14,5.8L15.81,6.77Z" />
+  <path android:fillColor="#ffc62828"
+        android:pathData="M16.4,6.7L16.67,7.55L17.46,7.14L17.05,7.93L17.9,8.2L17.05,8.47L17.46,9.26L16.67,8.85L16.4,9.7L16.13,8.85L15.34,9.26L15.75,8.47L14.9,8.2L15.75,7.93L15.34,7.14L16.13,7.55Z" />
+</vector>

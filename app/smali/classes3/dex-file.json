@@ -1,0 +1,6 @@
+{
+  "version": 39,
+  "markers": [
+    "~~R8{\"backend\":\"dex\",\"compilation-mode\":\"release\",\"desugared-library-identifiers\":[\"com.tools.android:desugar_jdk_libs_configuration_nio:2.1.5\"],\"has-checksums\":false,\"min-api\":28,\"pg-map-id\":\"f438a88fba69479744e5abb841e43c4f6d0acc54233f6a183c70c8e359c48bf7\",\"r8-mode\":\"full\",\"version\":\"9.4.14\"}"
+  ]
+}

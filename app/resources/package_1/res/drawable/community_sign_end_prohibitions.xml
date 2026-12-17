@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<vector android:height="48.0dp"
+        android:width="48.0dp"
+        android:viewportWidth="48.0"
+        android:viewportHeight="48.0" xmlns:android="http://schemas.android.com/apk/res/android">
+  <path android:fillColor="#ffffff"
+        android:pathData="M1.8,24A22.2,22.2 0 1,0 46.2,24A22.2,22.2 0 1,0 1.8,24Z" />
+  <path android:fillColor="#141414"
+        android:pathData="M3,24A21,21 0 1,0 45,24A21,21 0 1,0 3,24Z" />
+  <path android:fillColor="#ffffff"
+        android:pathData="M4.3,24A19.7,19.7 0 1,0 43.7,24A19.7,19.7 0 1,0 4.3,24Z" />
+  <path android:pathData="M6.96,32.69L32.69,6.96"
+        android:strokeColor="#141414"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="butt"
+        android:strokeLineJoin="miter" />
+  <path android:pathData="M8.56,35.26L35.26,8.56"
+        android:strokeColor="#141414"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="butt"
+        android:strokeLineJoin="miter" />
+  <path android:pathData="M10.49,37.51L37.51,10.49"
+        android:strokeColor="#141414"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="butt"
+        android:strokeLineJoin="miter" />
+  <path android:pathData="M12.74,39.44L39.44,12.74"
+        android:strokeColor="#141414"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="butt"
+        android:strokeLineJoin="miter" />
+  <path android:pathData="M15.31,41.04L41.04,15.31"
+        android:strokeColor="#141414"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="butt"
+        android:strokeLineJoin="miter" />
+</vector>

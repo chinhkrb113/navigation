@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "provisional": true,
+  "source": "Connect IQ SDK device data of 2026-09-13: personality.mss (system_color_dark__*, prompt_color_dark__title, activity_color_light__*, prompt_loc__/prompt_size__/prompt_font__, system_size__toast_icon, system_loc__hint_action_menu, system_input__action_menu: KEY_ENTER 4, KEY_ACTION_MENU 24, venu3 a touch area) and simulator.json layouts.toast. vivoactive6 gives no toast geometry (useSimPlacement), so its toast is fr265's scaled to 390 px (toastDerived). mipVieSystemFonts is W0's (harness GLYPHS=1 on fr255 in Vietnamese, Look.MIP_VIE_SYSTEM_FONTS = 1). Replace with the harness NATIVE=1 dump.",
+  "products": {
+    "fr255": {
+      "size": 260, "mip": true,
+      "ground": "#000000", "ink": "#FFFFFF", "inkDim": "#AAAAAA",
+      "day": { "ground": "#FFFFFF", "ink": "#000000", "inkDim": "#555555" },
+      "title": { "x": 26, "y": 19, "w": 208, "h": 48, "font": "FONT_XTINY" },
+      "body": { "x": 26, "y": 78, "w": 208, "h": 156, "font": "FONT_TINY" },
+      "toastIcon": 21,
+      "toast": { "height": 88, "iconX": 130, "iconY": 15, "iconSize": 21, "textX": 22, "textY": 62, "textW": 217, "font": "FONT_TINY", "lines": 1 },
+      "hint": { "x": 227, "y": 53 },
+      "actionButton": 4,
+      "mipVieSystemFonts": true,
+      "enhancedReadability": false
+    },
+    "fr255m": {
+      "size": 260, "mip": true,
+      "ground": "#000000", "ink": "#FFFFFF", "inkDim": "#AAAAAA",
+      "day": { "ground": "#FFFFFF", "ink": "#000000", "inkDim": "#555555" },
+      "title": { "x": 26, "y": 19, "w": 208, "h": 48, "font": "FONT_XTINY" },
+      "body": { "x": 26, "y": 78, "w": 208, "h": 156, "font": "FONT_TINY" },
+      "toastIcon": 21,
+      "toast": { "height": 88, "iconX": 130, "iconY": 15, "iconSize": 21, "textX": 22, "textY": 62, "textW": 217, "font": "FONT_TINY", "lines": 1 },
+      "hint": { "x": 227, "y": 53 },
+      "actionButton": 4,
+      "mipVieSystemFonts": true,
+      "enhancedReadability": false
+    },
+    "vivoactive6": {
+      "size": 390, "mip": false,
+      "ground": "#000000", "ink": "#FFFFFF", "inkDim": "#B3B3B3",
+      "title": { "x": 113, "y": 19, "w": 165, "h": 70, "font": "FONT_XTINY" },
+      "body": { "x": 39, "y": 98, "w": 312, "h": 215, "font": "FONT_TINY" },
+      "toastIcon": 40,
+      "toast": { "height": 138, "iconX": 195, "iconY": 25, "iconSize": 51, "textX": 49, "textY": 92, "textW": 291, "font": "FONT_TINY", "lines": 2, "derived": true },
+      "hint": { "x": 361, "y": 156 },
+      "actionButton": 24,
+      "mipVieSystemFonts": true,
+      "enhancedReadability": true
+    },
+    "fr265": {
+      "size": 416, "mip": false,
+      "ground": "#000000", "ink": "#FFFFFF", "inkDim": "#AAAAAA",
+      "title": { "x": 76, "y": 31, "w": 263, "h": 89, "font": "FONT_TINY" },
+      "body": { "x": 70, "y": 125, "w": 277, "h": 228, "font": "FONT_XTINY" },
+      "toastIcon": 40,
+      "toast": { "height": 147, "iconX": 208, "iconY": 27, "iconSize": 54, "textX": 52, "textY": 98, "textW": 310, "font": "FONT_XTINY", "lines": 2 },
+      "hint": { "x": 343, "y": 81 },
+      "actionButton": 4,
+      "mipVieSystemFonts": true,
+      "enhancedReadability": false
+    },
+    "fr965": {
+      "size": 454, "mip": false,
+      "ground": "#000000", "ink": "#FFFFFF", "inkDim": "#AAAAAA",
+      "title": { "x": 83, "y": 34, "w": 287, "h": 97, "font": "FONT_TINY" },
+      "body": { "x": 76, "y": 131, "w": 302, "h": 254, "font": "FONT_XTINY" },
+      "toastIcon": 45,
+      "toast": { "height": 161, "iconX": 227, "iconY": 30, "iconSize": 60, "textX": 57, "textY": 97, "textW": 338, "font": "FONT_XTINY", "lines": 2 },
+      "hint": { "x": 379, "y": 89 },
+      "actionButton": 4,
+      "mipVieSystemFonts": true,
+      "enhancedReadability": false
+    },
+    "venu3": {
+      "size": 454, "mip": false,
+      "ground": "#000000", "ink": "#FFFFFF", "inkDim": "#B3B3B3",
+      "title": { "x": 138, "y": 20, "w": 192, "h": 81, "font": "FONT_XTINY" },
+      "body": { "x": 45, "y": 114, "w": 363, "h": 250, "font": "FONT_TINY" },
+      "toastIcon": 38,
+      "toast": { "height": 159, "iconX": 227, "iconY": 58, "iconSize": 40, "textX": 62, "textY": 98, "textW": 334, "font": "FONT_TINY", "lines": 1 },
+      "actionButton": null,
+      "mipVieSystemFonts": true,
+      "enhancedReadability": true
+    }
+  }
+}

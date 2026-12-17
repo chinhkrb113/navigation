@@ -1,0 +1,1049 @@
+{
+ "asset": "abroad-province-locator-v1.bin",
+ "assetSha256": "6f117b58f7f5e6c86327fcd1c41a9311bbb973abfa7c6d5296d72fdf35d8a440",
+ "source": "2365d9f272ed2dc8",
+ "inputs": {
+  "TH": "THA-ADM1.geojson sha256 cc0d57b768ef179049e938250a8c8f46a0372d6a04caf747b3a47c53ad0b63c8",
+  "ID": "IDN-ADM1.geojson sha256 1f75ba5b05d53793b235327a306b33af2195ccef8b388a10b2d90498d87b02a1 (land); indonesia.osm.pbf (OpenStreetMap admin_level 4, ISO3166-2 ID-*: names, 2022 Papua split)"
+ },
+ "licence": "Open Data Commons Open Database License 1.0 (OpenStreetMap contributors; geoBoundaries gbOpen THA ADM1 and IDN ADM1)",
+ "tolerance": 0.0015,
+ "minArea": 0.0001,
+ "provinces": [
+  {
+   "id": "110",
+   "iso": "TH-10",
+   "name": "Bangkok",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 143
+  },
+  {
+   "id": "111",
+   "iso": "TH-11",
+   "name": "Samut Prakan",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 119
+  },
+  {
+   "id": "112",
+   "iso": "TH-12",
+   "name": "Nonthaburi",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 60
+  },
+  {
+   "id": "113",
+   "iso": "TH-13",
+   "name": "Pathum Thani",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 69
+  },
+  {
+   "id": "114",
+   "iso": "TH-14",
+   "name": "Phra Nakhon Si Ayutthaya",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 127
+  },
+  {
+   "id": "115",
+   "iso": "TH-15",
+   "name": "Ang Thong",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 77
+  },
+  {
+   "id": "116",
+   "iso": "TH-16",
+   "name": "Lopburi",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 144
+  },
+  {
+   "id": "117",
+   "iso": "TH-17",
+   "name": "Sing Buri",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 93
+  },
+  {
+   "id": "118",
+   "iso": "TH-18",
+   "name": "Chai Nat",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 125
+  },
+  {
+   "id": "119",
+   "iso": "TH-19",
+   "name": "Saraburi",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 205
+  },
+  {
+   "id": "120",
+   "iso": "TH-20",
+   "name": "Chon Buri",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 7,
+   "points": 390
+  },
+  {
+   "id": "121",
+   "iso": "TH-21",
+   "name": "Rayong",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 2,
+   "points": 220
+  },
+  {
+   "id": "122",
+   "iso": "TH-22",
+   "name": "Chanthaburi",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 280
+  },
+  {
+   "id": "123",
+   "iso": "TH-23",
+   "name": "Trat",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 10,
+   "points": 596
+  },
+  {
+   "id": "124",
+   "iso": "TH-24",
+   "name": "Chachoengsao",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 209
+  },
+  {
+   "id": "125",
+   "iso": "TH-25",
+   "name": "Prachin Buri",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 178
+  },
+  {
+   "id": "126",
+   "iso": "TH-26",
+   "name": "Nakhon Nayok",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 121
+  },
+  {
+   "id": "127",
+   "iso": "TH-27",
+   "name": "Sa Kaeo",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 269
+  },
+  {
+   "id": "130",
+   "iso": "TH-30",
+   "name": "Nakhon Ratchasima",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 448
+  },
+  {
+   "id": "131",
+   "iso": "TH-31",
+   "name": "Buri Ram",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 618
+  },
+  {
+   "id": "132",
+   "iso": "TH-32",
+   "name": "Surin",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 577
+  },
+  {
+   "id": "133",
+   "iso": "TH-33",
+   "name": "Si Sa Ket",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 308
+  },
+  {
+   "id": "134",
+   "iso": "TH-34",
+   "name": "Ubon Ratchathani",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 474
+  },
+  {
+   "id": "135",
+   "iso": "TH-35",
+   "name": "Yasothon",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 282
+  },
+  {
+   "id": "136",
+   "iso": "TH-36",
+   "name": "Chaiyaphum",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 416
+  },
+  {
+   "id": "137",
+   "iso": "TH-37",
+   "name": "Amnat Charoen",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 90
+  },
+  {
+   "id": "138",
+   "iso": "TH-38",
+   "name": "Bueng Kan",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 182
+  },
+  {
+   "id": "139",
+   "iso": "TH-39",
+   "name": "Nong Bua Lam Phu",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 227
+  },
+  {
+   "id": "140",
+   "iso": "TH-40",
+   "name": "Khon Kaen",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 589
+  },
+  {
+   "id": "141",
+   "iso": "TH-41",
+   "name": "Udon Thani",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 395
+  },
+  {
+   "id": "142",
+   "iso": "TH-42",
+   "name": "Loei",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 512
+  },
+  {
+   "id": "143",
+   "iso": "TH-43",
+   "name": "Nong Khai",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 239
+  },
+  {
+   "id": "144",
+   "iso": "TH-44",
+   "name": "Maha Sarakham",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 272
+  },
+  {
+   "id": "145",
+   "iso": "TH-45",
+   "name": "Roi Et",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 347
+  },
+  {
+   "id": "146",
+   "iso": "TH-46",
+   "name": "Kalasin",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 279
+  },
+  {
+   "id": "147",
+   "iso": "TH-47",
+   "name": "Sakon Nakhon",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 358
+  },
+  {
+   "id": "148",
+   "iso": "TH-48",
+   "name": "Nakhon Phanom",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 186
+  },
+  {
+   "id": "149",
+   "iso": "TH-49",
+   "name": "Mukdahan",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 127
+  },
+  {
+   "id": "150",
+   "iso": "TH-50",
+   "name": "Chiang Mai",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 756
+  },
+  {
+   "id": "151",
+   "iso": "TH-51",
+   "name": "Lamphun",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 284
+  },
+  {
+   "id": "152",
+   "iso": "TH-52",
+   "name": "Lampang",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 457
+  },
+  {
+   "id": "153",
+   "iso": "TH-53",
+   "name": "Uttaradit",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 352
+  },
+  {
+   "id": "154",
+   "iso": "TH-54",
+   "name": "Phrae",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 276
+  },
+  {
+   "id": "155",
+   "iso": "TH-55",
+   "name": "Nan",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 524
+  },
+  {
+   "id": "156",
+   "iso": "TH-56",
+   "name": "Phayao",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 264
+  },
+  {
+   "id": "157",
+   "iso": "TH-57",
+   "name": "Chiang Rai",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 517
+  },
+  {
+   "id": "158",
+   "iso": "TH-58",
+   "name": "Mae Hong Son",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 660
+  },
+  {
+   "id": "160",
+   "iso": "TH-60",
+   "name": "Nakhon Sawan",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 364
+  },
+  {
+   "id": "161",
+   "iso": "TH-61",
+   "name": "Uthai Thani",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 274
+  },
+  {
+   "id": "162",
+   "iso": "TH-62",
+   "name": "Kamphaeng Phet",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 283
+  },
+  {
+   "id": "163",
+   "iso": "TH-63",
+   "name": "Tak",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 966
+  },
+  {
+   "id": "164",
+   "iso": "TH-64",
+   "name": "Sukhothai",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 231
+  },
+  {
+   "id": "165",
+   "iso": "TH-65",
+   "name": "Phitsanulok",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 343
+  },
+  {
+   "id": "166",
+   "iso": "TH-66",
+   "name": "Phichit",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 128
+  },
+  {
+   "id": "167",
+   "iso": "TH-67",
+   "name": "Phetchabun",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 327
+  },
+  {
+   "id": "170",
+   "iso": "TH-70",
+   "name": "Ratchaburi",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 221
+  },
+  {
+   "id": "171",
+   "iso": "TH-71",
+   "name": "Kanchanaburi",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 579
+  },
+  {
+   "id": "172",
+   "iso": "TH-72",
+   "name": "Suphan Buri",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 234
+  },
+  {
+   "id": "173",
+   "iso": "TH-73",
+   "name": "Nakhon Pathom",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 138
+  },
+  {
+   "id": "174",
+   "iso": "TH-74",
+   "name": "Samut Sakhon",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 117
+  },
+  {
+   "id": "175",
+   "iso": "TH-75",
+   "name": "Samut Songkhram",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 59
+  },
+  {
+   "id": "176",
+   "iso": "TH-76",
+   "name": "Phetchaburi",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 265
+  },
+  {
+   "id": "177",
+   "iso": "TH-77",
+   "name": "Prachuap Khiri Khan",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 509
+  },
+  {
+   "id": "180",
+   "iso": "TH-80",
+   "name": "Nakhon Si Thammarat",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 305
+  },
+  {
+   "id": "181",
+   "iso": "TH-81",
+   "name": "Krabi",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 7,
+   "points": 491
+  },
+  {
+   "id": "182",
+   "iso": "TH-82",
+   "name": "Phangnga",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 13,
+   "points": 932
+  },
+  {
+   "id": "183",
+   "iso": "TH-83",
+   "name": "Phuket",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 8,
+   "points": 349
+  },
+  {
+   "id": "184",
+   "iso": "TH-84",
+   "name": "Surat Thani",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 8,
+   "points": 658
+  },
+  {
+   "id": "185",
+   "iso": "TH-85",
+   "name": "Ranong",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 6,
+   "points": 490
+  },
+  {
+   "id": "186",
+   "iso": "TH-86",
+   "name": "Chumphon",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 3,
+   "points": 517
+  },
+  {
+   "id": "190",
+   "iso": "TH-90",
+   "name": "Songkhla",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 331
+  },
+  {
+   "id": "191",
+   "iso": "TH-91",
+   "name": "Satun",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 7,
+   "points": 384
+  },
+  {
+   "id": "192",
+   "iso": "TH-92",
+   "name": "Trang",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 4,
+   "points": 280
+  },
+  {
+   "id": "193",
+   "iso": "TH-93",
+   "name": "Phatthalung",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 129
+  },
+  {
+   "id": "194",
+   "iso": "TH-94",
+   "name": "Pattani",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 146
+  },
+  {
+   "id": "195",
+   "iso": "TH-95",
+   "name": "Yala",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 356
+  },
+  {
+   "id": "196",
+   "iso": "TH-96",
+   "name": "Narathiwat",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 272
+  },
+  {
+   "id": "201",
+   "iso": "ID-AC",
+   "name": "Aceh",
+   "local": "Aceh",
+   "source": "geoBoundaries",
+   "polygons": 24,
+   "points": 1814
+  },
+  {
+   "id": "202",
+   "iso": "ID-BA",
+   "name": "Bali",
+   "local": "Bali",
+   "source": "geoBoundaries",
+   "polygons": 6,
+   "points": 548
+  },
+  {
+   "id": "203",
+   "iso": "ID-BB",
+   "name": "Bangka-Belitung Islands",
+   "local": "Kepulauan Bangka Belitung",
+   "source": "geoBoundaries",
+   "polygons": 39,
+   "points": 1361
+  },
+  {
+   "id": "204",
+   "iso": "ID-BE",
+   "name": "Bengkulu",
+   "local": "Bengkulu",
+   "source": "geoBoundaries",
+   "polygons": 3,
+   "points": 601
+  },
+  {
+   "id": "205",
+   "iso": "ID-BT",
+   "name": "Banten",
+   "local": "Banten",
+   "source": "geoBoundaries",
+   "polygons": 9,
+   "points": 978
+  },
+  {
+   "id": "206",
+   "iso": "ID-GO",
+   "name": "Gorontalo",
+   "local": "Gorontalo",
+   "source": "geoBoundaries",
+   "polygons": 5,
+   "points": 661
+  },
+  {
+   "id": "207",
+   "iso": "ID-JA",
+   "name": "Jambi",
+   "local": "Jambi",
+   "source": "geoBoundaries",
+   "polygons": 3,
+   "points": 648
+  },
+  {
+   "id": "208",
+   "iso": "ID-JB",
+   "name": "West Java",
+   "local": "Jawa Barat",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 892
+  },
+  {
+   "id": "209",
+   "iso": "ID-JI",
+   "name": "East Java",
+   "local": "Jawa Timur",
+   "source": "geoBoundaries",
+   "polygons": 33,
+   "points": 2848
+  },
+  {
+   "id": "210",
+   "iso": "ID-JK",
+   "name": "Special Capital Region of Jakarta",
+   "local": "Daerah Khusus Ibukota Jakarta",
+   "source": "geoBoundaries",
+   "polygons": 2,
+   "points": 218
+  },
+  {
+   "id": "211",
+   "iso": "ID-JT",
+   "name": "Central Java",
+   "local": "Jawa Tengah",
+   "source": "geoBoundaries",
+   "polygons": 4,
+   "points": 1036
+  },
+  {
+   "id": "212",
+   "iso": "ID-KB",
+   "name": "West Kalimantan",
+   "local": "Kalimantan Barat",
+   "source": "geoBoundaries",
+   "polygons": 11,
+   "points": 2094
+  },
+  {
+   "id": "213",
+   "iso": "ID-KI",
+   "name": "East Kalimantan",
+   "local": "Kalimantan Timur",
+   "source": "geoBoundaries",
+   "polygons": 10,
+   "points": 1938
+  },
+  {
+   "id": "214",
+   "iso": "ID-KR",
+   "name": "Riau Islands",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 193,
+   "points": 4677
+  },
+  {
+   "id": "215",
+   "iso": "ID-KS",
+   "name": "South Kalimantan",
+   "local": "Kalimantan Selatan",
+   "source": "geoBoundaries",
+   "polygons": 18,
+   "points": 1063
+  },
+  {
+   "id": "216",
+   "iso": "ID-KT",
+   "name": "Central Kalimantan",
+   "local": "Kalimantan Tengah",
+   "source": "geoBoundaries",
+   "polygons": 2,
+   "points": 1191
+  },
+  {
+   "id": "217",
+   "iso": "ID-KU",
+   "name": "North Kalimantan",
+   "local": "Kalimantan Utara",
+   "source": "geoBoundaries",
+   "polygons": 29,
+   "points": 1690
+  },
+  {
+   "id": "218",
+   "iso": "ID-LA",
+   "name": "Lampung",
+   "local": "Lampung",
+   "source": "geoBoundaries",
+   "polygons": 16,
+   "points": 1018
+  },
+  {
+   "id": "219",
+   "iso": "ID-MA",
+   "name": "Maluku",
+   "local": "Maluku",
+   "source": "geoBoundaries",
+   "polygons": 176,
+   "points": 7436
+  },
+  {
+   "id": "220",
+   "iso": "ID-MU",
+   "name": "North Maluku",
+   "local": "Maluku Utara",
+   "source": "geoBoundaries",
+   "polygons": 99,
+   "points": 5670
+  },
+  {
+   "id": "221",
+   "iso": "ID-NB",
+   "name": "West Nusa Tenggara",
+   "local": "Nusa Tenggara Barat",
+   "source": "geoBoundaries",
+   "polygons": 31,
+   "points": 2959
+  },
+  {
+   "id": "222",
+   "iso": "ID-NT",
+   "name": "East Nusa Tenggara",
+   "local": "Nusa Tenggara Timur",
+   "source": "geoBoundaries",
+   "polygons": 54,
+   "points": 5301
+  },
+  {
+   "id": "223",
+   "iso": "ID-PA",
+   "name": "Papua",
+   "local": "Papua",
+   "source": "OpenStreetMap on geoBoundaries land",
+   "polygons": 36,
+   "points": 3505
+  },
+  {
+   "id": "224",
+   "iso": "ID-PB",
+   "name": "West Papua",
+   "local": "Papua Barat",
+   "source": "OpenStreetMap on geoBoundaries land",
+   "polygons": 43,
+   "points": 3643
+  },
+  {
+   "id": "225",
+   "iso": "ID-PD",
+   "name": "Southwest Papua",
+   "local": "Papua Barat Daya",
+   "source": "OpenStreetMap on geoBoundaries land",
+   "polygons": 93,
+   "points": 4833
+  },
+  {
+   "id": "226",
+   "iso": "ID-PE",
+   "name": "Highland Papua",
+   "local": "Papua Pegunungan",
+   "source": "OpenStreetMap on geoBoundaries land",
+   "polygons": 1,
+   "points": 1116
+  },
+  {
+   "id": "227",
+   "iso": "ID-PS",
+   "name": "South Papua",
+   "local": "Papua Selatan",
+   "source": "OpenStreetMap on geoBoundaries land",
+   "polygons": 23,
+   "points": 1664
+  },
+  {
+   "id": "228",
+   "iso": "ID-PT",
+   "name": "Central Papua",
+   "local": "Papua Tengah",
+   "source": "OpenStreetMap on geoBoundaries land",
+   "polygons": 8,
+   "points": 1786
+  },
+  {
+   "id": "229",
+   "iso": "ID-RI",
+   "name": "Riau",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 22,
+   "points": 1145
+  },
+  {
+   "id": "230",
+   "iso": "ID-SA",
+   "name": "North Sulawesi",
+   "local": "Sulawesi Utara",
+   "source": "geoBoundaries",
+   "polygons": 39,
+   "points": 2086
+  },
+  {
+   "id": "231",
+   "iso": "ID-SB",
+   "name": "West Sumatra",
+   "local": "Sumatera Barat",
+   "source": "geoBoundaries",
+   "polygons": 28,
+   "points": 1898
+  },
+  {
+   "id": "232",
+   "iso": "ID-SG",
+   "name": "Southeast Sulawesi",
+   "local": "Sulawesi Tenggara",
+   "source": "geoBoundaries",
+   "polygons": 43,
+   "points": 3949
+  },
+  {
+   "id": "233",
+   "iso": "ID-SN",
+   "name": "South Sulawesi",
+   "local": "Sulawesi Selatan",
+   "source": "geoBoundaries",
+   "polygons": 27,
+   "points": 2023
+  },
+  {
+   "id": "234",
+   "iso": "ID-SR",
+   "name": "West Sulawesi",
+   "local": "Sulawesi Barat",
+   "source": "geoBoundaries",
+   "polygons": 2,
+   "points": 528
+  },
+  {
+   "id": "235",
+   "iso": "ID-SS",
+   "name": "South Sumatra",
+   "local": "Sumatera Selatan",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 1022
+  },
+  {
+   "id": "236",
+   "iso": "ID-ST",
+   "name": "Central Sulawesi",
+   "local": "Sulawesi Tengah",
+   "source": "geoBoundaries",
+   "polygons": 44,
+   "points": 4648
+  },
+  {
+   "id": "237",
+   "iso": "ID-SU",
+   "name": "North Sumatra",
+   "local": "",
+   "source": "geoBoundaries",
+   "polygons": 32,
+   "points": 2033
+  },
+  {
+   "id": "238",
+   "iso": "ID-YO",
+   "name": "Special Region of Yogyakarta",
+   "local": "Daerah Istimewa Yogyakarta",
+   "source": "geoBoundaries",
+   "polygons": 1,
+   "points": 256
+  }
+ ]
+}

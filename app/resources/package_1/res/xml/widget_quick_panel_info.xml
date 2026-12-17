@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<appwidget-provider android:description="@string/widget_quick_panel_description"
+                    android:minWidth="250.0dp"
+                    android:minHeight="110.0dp"
+                    android:updatePeriodMillis="0"
+                    android:initialLayout="@layout/widget_quick_panel"
+                    android:previewImage="@drawable/widget_preview_panel"
+                    android:resizeMode="horizontal|vertical"
+                    android:minResizeWidth="110.0dp"
+                    android:minResizeHeight="40.0dp"
+                    android:widgetCategory="home_screen"
+                    android:previewLayout="@layout/widget_quick_panel"
+                    android:targetCellWidth="4"
+                    android:targetCellHeight="2" xmlns:android="http://schemas.android.com/apk/res/android" />

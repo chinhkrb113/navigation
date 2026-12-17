@@ -1,0 +1,221 @@
+.class public abstract Ljd1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Lxw0;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 12
+
+    new-instance v0, Lxw0;
+
+    const/high16 v1, 0x3e800000
+
+    const v2, 0x3dcccccd
+
+    const/high16 v3, 0x3f800000
+
+    invoke-direct {v0, v1, v2, v1, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const/4 v2, 0x0
+
+    const v4, 0x3f147ae1    # 0.58f
+
+    invoke-direct {v0, v2, v2, v4, v3}, Lxw0;-><init>(FFFF)V
+
+    sput-object v0, Ljd1;->a:Lxw0;
+
+    new-instance v0, Lxw0;
+
+    const v5, 0x3ed70a3d    # 0.42f
+
+    invoke-direct {v0, v5, v2, v3, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    invoke-direct {v0, v5, v2, v4, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v4, 0x3df5c28f
+
+    const v5, 0x3ec7ae14    # 0.39f
+
+    invoke-direct {v0, v4, v2, v5, v2}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v4, 0x3f1c28f6
+
+    const v5, 0x3f6147ae    # 0.88f
+
+    invoke-direct {v0, v4, v3, v5, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v4, 0x3ebd70a4
+
+    const v5, 0x3f2147ae    # 0.63f
+
+    invoke-direct {v0, v4, v2, v5, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v4, 0x3f2b851f
+
+    const v5, 0x3ea3d70a    # 0.32f
+
+    invoke-direct {v0, v5, v2, v4, v2}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v4, 0x3ea8f5c3
+
+    const v6, 0x3f2e147b    # 0.68f
+
+    invoke-direct {v0, v4, v3, v6, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v4, 0x3f266666
+
+    const v7, 0x3eb33333    # 0.35f
+
+    invoke-direct {v0, v4, v2, v7, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v4, 0x3f47ae14
+
+    const v7, 0x3f23d70a    # 0.64f
+
+    invoke-direct {v0, v7, v2, v4, v2}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v4, 0x3e6147ae
+
+    const v8, 0x3eb851ec    # 0.36f
+
+    invoke-direct {v0, v4, v3, v8, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v4, 0x3f547ae1
+
+    const v9, 0x3e2e147b    # 0.17f
+
+    invoke-direct {v0, v4, v2, v9, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v4, 0x3f0ccccd
+
+    const v9, 0x3ee66666
+
+    invoke-direct {v0, v4, v2, v3, v9}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    invoke-direct {v0, v2, v4, v9, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v10, 0x3f59999a
+
+    const v11, 0x3e19999a    # 0.15f
+
+    invoke-direct {v0, v10, v2, v11, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v10, 0x3de147ae
+
+    const/high16 v11, 0x3f000000    # 0.5f
+
+    invoke-direct {v0, v10, v2, v11, v2}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v10, 0x3f63d70a    # 0.89f
+
+    invoke-direct {v0, v11, v3, v10, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    invoke-direct {v0, v9, v2, v4, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const/high16 v4, 0x3f400000    # 0.75f
+
+    invoke-direct {v0, v11, v2, v4, v2}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    invoke-direct {v0, v1, v3, v11, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v1, 0x3f428f5c
+
+    const v4, 0x3e75c28f    # 0.24f
+
+    invoke-direct {v0, v1, v2, v4, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v1, 0x3f333333
+
+    const v4, 0x3f570a3d    # 0.84f
+
+    invoke-direct {v0, v1, v2, v4, v2}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v1, 0x3e23d70a
+
+    const v4, 0x3e99999a    # 0.3f
+
+    invoke-direct {v0, v1, v3, v4, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v1, 0x3f5eb852
+
+    const v4, 0x3e051eb8    # 0.13f
+
+    invoke-direct {v0, v1, v2, v4, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v1, 0x3f28f5c3
+
+    const v4, -0x40f0a3d7
+
+    invoke-direct {v0, v8, v2, v1, v4}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v1, 0x3eae147b
+
+    const v2, 0x3fc7ae14    # 1.56f
+
+    invoke-direct {v0, v1, v2, v7, v3}, Lxw0;-><init>(FFFF)V
+
+    new-instance v0, Lxw0;
+
+    const v1, -0x40e66666
+
+    const v2, 0x3fcccccd
+
+    invoke-direct {v0, v6, v1, v5, v2}, Lxw0;-><init>(FFFF)V
+
+    return-void
+.end method

@@ -1,0 +1,8 @@
+.class public interface abstract Lm7;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract a(JJLk24;)J
+.end method
